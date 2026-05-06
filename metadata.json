@@ -1,0 +1,6 @@
+{
+  "name": "AlphaDetect ML",
+  "description": "A machine learning application for detecting English alphabets (A-Z, a-z) using scikit-learn and FastAPI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
