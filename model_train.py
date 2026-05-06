@@ -14,7 +14,7 @@ def train():
         # We use 'emnist_letters' as it's smaller and follows alphabetical detection.
         # Note: EMNIST letters merges A and a into one class. 
         # If strict upper/lower is needed, use 'emnist_byclass'.
-        dataset = fetch_openml('emnist_letters', version=1, as_frame=False)
+        dataset = fetch_openml('EMNIST_Letters', version=1, as_frame=False, parser='auto')
         X = dataset.data
         y = dataset.target
         
